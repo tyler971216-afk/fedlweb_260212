@@ -184,6 +184,7 @@ export const MEMBERS: Member[] = [
 
 export const BOARD_ITEMS: BoardItem[] = [
   // Notice items provided
+  { id: 'n49', title: '[Award] 김범진 학생 에쓰-오일 우수학위논문상 수상', date: '2026-11-13', type: 'Notice'},
   { id: 'n48', title: '[Award] 김범진 학생 삼성디스플레이 산학협력논문대회 금상 수상', date: '2024-10-02', type: 'Notice', views: 2242 },
   { id: 'n47', title: '[Award] 박경태 학생 국제학회인 MRS에서 Best poster award 수상', date: '2023-12-14', type: 'Notice', views: 2796 },
   { id: 'n46', title: '[Published] 신희창 학생 논문 국제학술지 "Nature Materials" 게재', date: '2023-12-14', type: 'Notice', views: 3026 },
