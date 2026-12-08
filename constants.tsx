@@ -109,10 +109,9 @@ export const MEMBERS: Member[] = [
   { id: 'phd12', name: '내경한', degree: 'Integrate M.S/Ph.D', email: '2026324180@yonsei.ac.kr', researchArea: '2D materials based electronics, Micro LED', image: '/images/members/kh_nae.jpg', role: 'Ph.D Student', category: 'Ph.D students' },
   
   // M.S Students
-  { id: 'ms1', name: '김하영', degree: 'M.S.', email: 'wonan0254@yonsei.ac.kr', researchArea: '2D materials based electronics, P-type', image: '/images/members/hy_kim.jpg', role: 'M.S Student', category: 'M.S students' },
-  { id: 'ms2', name: '최민규', degree: 'M.S.', email: 'rb0401@yonsei.ac.kr', researchArea: '2D materials based electronics, Micro LED', image: '/images/members/mk_choi.jfif', role: 'M.S Student', category: 'M.S students' },
-  { id: 'ms3', name: '전다연', degree: 'M.S.', email: 'jeondarang@yonsei.ac.kr', researchArea: '2D materials based Bio-medical devices', image: '/images/members/dy_jeon.jpg', role: 'M.S Student', category: 'M.S students' },
-  { id: 'ms4', name: '박성민', degree: 'M.S.', email: 'smpark00@yonsei.ac.kr', researchArea: '2D material synthesis', image: '/images/members/sm_park.jpg', role: 'M.S Student', category: 'M.S students' },
+  { id: 'ms1', name: '최민규', degree: 'M.S.', email: 'rb0401@yonsei.ac.kr', researchArea: '2D materials based electronics, Micro LED', image: '/images/members/mk_choi.jfif', role: 'M.S Student', category: 'M.S students' },
+  { id: 'ms2', name: '전다연', degree: 'M.S.', email: 'jeondarang@yonsei.ac.kr', researchArea: '2D materials based Bio-medical devices', image: '/images/members/dy_jeon.jpg', role: 'M.S Student', category: 'M.S students' },
+  { id: 'ms3', name: '박성민', degree: 'M.S.', email: 'smpark00@yonsei.ac.kr', researchArea: '2D material synthesis', image: '/images/members/sm_park.jpg', role: 'M.S Student', category: 'M.S students' },
   
   // Staff
   {
@@ -179,7 +178,8 @@ export const MEMBERS: Member[] = [
   { id: 'al51', name: '이혜령 (Lee Hyeryeong)', degree: 'M.S.', currentInstitution: 'Samsung Electronics', category: 'Alumni', image: '', role: 'Alumni' },
   { id: 'al52', name: '양승민 (Yang Seungmin)', degree: 'M.S.', currentInstitution: 'UC Berkeley', category: 'Alumni', image: '', role: 'Alumni' },
   { id: 'al53', name: '김정아 (Kim, Jeong-A)', degree: 'M.S.', currentInstitution: 'KLA', category: 'Alumni', image: '', role: 'Alumni' },
-  { id: 'al54', name: '김범진 (Kim, Beomjin)', degree: 'Ph.D', currentInstitution: 'OpenAI', category: 'Alumni', image: '', role: 'Alumni' }
+  { id: 'al54', name: '김범진 (Kim, Beomjin)', degree: 'Ph.D', currentInstitution: 'OpenAI', category: 'Alumni', image: '', role: 'Alumni' },
+  { id: 'al55', name: '김하영 (Kim, Hayoung)', degree: 'M.S.', currentInstitution: 'KLA', category: 'Alumni', image: '', role: 'Alumni' }
 ];
 
 export const BOARD_ITEMS: BoardItem[] = [
